@@ -1,0 +1,23 @@
+services:
+  mongodb:
+    image: mongo:7
+    container_name: bdms-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - bdms_mongo_data:/data/db
+
+  redis:
+    image: redis:7-alpine
+    container_name: bdms-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    command: redis-server --appendonly yes
+    volumes:
+      - bdms_redis_data:/data
+
+volumes:
+  bdms_mongo_data:
+  bdms_redis_data:
