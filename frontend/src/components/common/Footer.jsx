@@ -166,6 +166,10 @@ export function Footer() {
           <p>
             © {new Date().getFullYear()} VitalLink Blood Donation Management System.
           </p>
+             
+                <p className="font-medium text-white">
+    Made & Crafted with ❤️ by <span className="font-bold text-[#FDA4AF]">Aryan Vyas</span>
+  </p>
 
           <p>
             Built for healthcare reliability and donor privacy.
